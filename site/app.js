@@ -886,7 +886,7 @@
     bindRange("range", "range", renderDaily);
     const sharedCount = new Set(D.daily.venue_comparison.matched.map(row => row[5])).size;
     $("#overview-shared").textContent = `Compare the ${sharedCount} tickers traded on the original four sources on matching dates`;
-    $("#product-options").open = ui.sample !== "all";
+    $("#ondo-protocol-details").open = location.hash === "#ondo-h";
     bindRange("sample", "sample", () => {
       const url = new URL(location.href);
       if (ui.sample !== "all") url.searchParams.set("sample", ui.sample);
