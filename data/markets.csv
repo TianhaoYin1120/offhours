@@ -110,6 +110,7 @@ binance:TMFBUSDT,binance,TMFBUSDT,TMFB,USDT,direxion-daily-20-year-treasury-bull
 binance:TQQQBUSDT,binance,TQQQBUSDT,TQQQB,USDT,proshares-ultrapro-qqq-bstocks-tokenized-stock,bstocks,TQQQ,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:TSLABUSDT,binance,TSLABUSDT,TSLAB,USDT,tesla-bstocks-tokenized-stock,bstocks,TSLA,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:TSMBUSDT,binance,TSMBUSDT,TSMB,USDT,tsmc-bstocks-tokenized-stock,bstocks,TSM,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
+binance:TTWOBUSDT,binance,TTWOBUSDT,TTWOB,USDT,,bstocks,TTWO,cex,usd,,,1800,0.0,2026-11-30T20:19:52+00:00,
 binance:USARBUSDT,binance,USARBUSDT,USARB,USDT,usa-rare-earth-bstocks-tokenized-stock,bstocks,USAR,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:USDEBUSDT,binance,USDEBUSDT,USDEB,USDT,stablecoinx-bstocks-tokenized-stock,bstocks,USDE,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:UVXYBUSDT,binance,UVXYBUSDT,UVXYB,USDT,proshares-ultra-vix-short-term-futures-etf-bstocks-tokenized-etf,bstocks,UVXY,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
