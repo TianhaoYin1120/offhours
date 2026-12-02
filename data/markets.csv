@@ -68,6 +68,7 @@ binance:LLYBUSDT,binance,LLYBUSDT,LLYB,USDT,eli-lilly-bstocks-tokenized-stock,bs
 binance:MDBBUSDT,binance,MDBBUSDT,MDBB,USDT,mongodb-bstocks-tokenized-stock,bstocks,MDB,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:MELIBUSDT,binance,MELIBUSDT,MELIB,USDT,mercadolibre-bstocks-tokenized-stock,bstocks,MELI,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:METABUSDT,binance,METABUSDT,METAB,USDT,meta-platforms-bstocks-tokenized-stock,bstocks,META,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
+binance:MINIMAXBUSDT,binance,MINIMAXBUSDT,MINIMAXB,USDT,,bstocks,MINIMAX,cex,usd,,,1800,0.0,2026-12-02T04:36:13+00:00,
 binance:MRNABUSDT,binance,MRNABUSDT,MRNAB,USDT,moderna-bstocks-tokenized-stock,bstocks,MRNA,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:MRVLBUSDT,binance,MRVLBUSDT,MRVLB,USDT,marvell-technology-bstocks-tokenized-stock,bstocks,MRVL,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:MSFTBUSDT,binance,MSFTBUSDT,MSFTB,USDT,microsoft-bstocks-tokenized-stock,bstocks,MSFT,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
@@ -106,6 +107,7 @@ binance:SPCXBUSDT,binance,SPCXBUSDT,SPCXB,USDT,spacex-bstocks-tokenized-stock,bs
 binance:SPYBUSDT,binance,SPYBUSDT,SPYB,USDT,spy-bstocks-tokenized-stock,bstocks,SPY,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:SQQQBUSDT,binance,SQQQBUSDT,SQQQB,USDT,proshares-ultrapro-short-qqq-bstocks-tokenized-stock,bstocks,SQQQ,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:STXBUSDT,binance,STXBUSDT,STXB,USDT,seagate-bstocks-tokenized-stock,bstocks,STX,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
+binance:TENCENTBUSDT,binance,TENCENTBUSDT,TENCENTB,USDT,,bstocks,TENCENT,cex,usd,,,1800,0.0,2026-12-02T04:36:13+00:00,
 binance:TMFBUSDT,binance,TMFBUSDT,TMFB,USDT,direxion-daily-20-year-treasury-bull-3x-etf-bstocks-tokenized-etf,bstocks,TMF,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:TQQQBUSDT,binance,TQQQBUSDT,TQQQB,USDT,proshares-ultrapro-qqq-bstocks-tokenized-stock,bstocks,TQQQ,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:TSLABUSDT,binance,TSLABUSDT,TSLAB,USDT,tesla-bstocks-tokenized-stock,bstocks,TSLA,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
@@ -117,6 +119,7 @@ binance:UVXYBUSDT,binance,UVXYBUSDT,UVXYB,USDT,proshares-ultra-vix-short-term-fu
 binance:VSTBUSDT,binance,VSTBUSDT,VSTB,USDT,vistra-corp-bstocks-tokenized-stock,bstocks,VST,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:WDCBUSDT,binance,WDCBUSDT,WDCB,USDT,western-digital-bstocks-tokenized-stock,bstocks,WDC,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:WENBUSDT,binance,WENBUSDT,WENB,USDT,wendy-s-bstocks-tokenized-stock,bstocks,WEN,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
+binance:ZHIPUBUSDT,binance,ZHIPUBUSDT,ZHIPUB,USDT,,bstocks,ZHIPU,cex,usd,,,1800,0.0,2026-12-02T04:36:13+00:00,
 binance:ZMBUSDT,binance,ZMBUSDT,ZMB,USDT,zoom-bstocks-tokenized-stock,bstocks,ZM,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 dex-base:0x00baeedb7f9e7c990af09fc882cf92778f652444,dex-base,0x00baeedb7f9e7c990af09fc882cf92778f652444,GOOGLc,USDC,,coinbase,GOOGL,dex,usd,base,base,900,11043.9215788875,2026-11-26T10:53:31+00:00,0xb2000000000000000000002d0ba3164cc74f58b7
 dex-base:0x013fcb940735d17c81d3b91557acc62da723d9d5,dex-base,0x013fcb940735d17c81d3b91557acc62da723d9d5,ULc,USDC,,coinbase,UL,dex,usd,base,base,900,4.250051571,2026-11-26T10:53:31+00:00,0xb200000000000000000000349ef3aa93a0897476

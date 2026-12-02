@@ -68,6 +68,7 @@
   "MDBB": "Mongodb (bStocks)",
   "MELIB": "MercadoLibre (bStocks)",
   "METAB": "Meta (bStocks)",
+  "MINIMAXB": "Minimax (bStocks) - HK 00100",
   "MRNAB": "Moderna (bStocks)",
   "MRVLB": "Marvell Technology (bStocks)",
   "MSFTB": "Microsoft (bStocks)",
@@ -106,6 +107,7 @@
   "SPYB": "SPY (bStocks)",
   "SQQQB": "ProShares UltraPro Short QQQ (bStocks)",
   "STXB": "Seagate (bStocks)",
+  "TENCENTB": "Tencent (bStocks) - HK 00700",
   "TMFB": "Direxion Daily 20 Year Treasury Bull 3X ETF (bStocks)",
   "TQQQB": "ProShares UltraPro QQQ (bStocks)",
   "TSLAB": "Tesla (bStocks)",
@@ -117,5 +119,6 @@
   "VSTB": "Vistra Corp (bStocks)",
   "WDCB": "Western Digital (bStocks)",
   "WENB": "Wendy's (bStocks)",
+  "ZHIPUB": "Z.AI (bStocks) - HK 02513",
   "ZMB": "Zoom (bStocks)"
 }
