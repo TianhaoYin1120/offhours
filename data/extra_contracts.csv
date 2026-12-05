@@ -3,6 +3,7 @@ solana,Xs8LesEYZb7SZJrW85hMrrVzyeoyxKrCNVnpEURLzZp,RDW,RDWx,Redwire xStock,xstoc
 solana,XsXJBom7kFSxA6hc2ArzUwe6o6zyRU1AdHTfvev1HkG,USO,USOx,United States Oil Fund xStock,xstocks
 solana,XsxtnDUJzTMjqmzajufokv9xrG868kvkp5KNuNNsU4d,SKDD,SKDDx,GraniteShares 2x Short SK Hynix Daily ETF xStock,xstocks
 solana,XstZ31nh6HKMkkNgEcXqAJuF2CFmexYkM4tGaNtUVWK,SKUU,SKUUx,GraniteShares 2x Long SK Hynix Daily ETF xStock,xstocks
+solana,XsvVsjMoBRwH3AaRaZu6YMuEdSWSbCdpxPFCrfMXQfk,FIGR,FIGRx,Figure Technology Solutions xStock,xstocks
 solana,Xsq3YJ62Kyyqj92w8jwoQLiUzPwFGBfibffe12dJ3Vg,ARQQ,ARQQx,Arqit Quantum xStock,xstocks
 solana,XsSdwPGhuiTBir2bpJTiJkEhfMEn5bG75XevuePua1q,PDD,PDDx,PDD xStock,xstocks
 solana,XsNKpPnrpzt3MRF7dA9EtAxWyrdivwN5xyvHUi2iweV,PENG,PENGx,Penguin Solutions xStock,xstocks
@@ -19,6 +20,7 @@ solana,XswM1GWRLNrUQWCXrcJDpwzpTFnzgB5U1NNpLGzTm1s,SOUN,SOUNx,SoundHound AI xSto
 solana,XsV4wp56vcokXjRWaeBxhf5PrYLtGtNxWDa9KddWGcx,HTZ,HTZx,Hertz Global xStock,xstocks
 solana,Xsc5BxL1ucvrQNXZqW3CT8M9gWTko1LPSLLkSVzGe9h,FLNC,FLNCx,Fluence Energy xStock,xstocks
 solana,XsRJiWgqGJrDaidERfWfdZkaxdA4VPjVEqN6XFctpp3,QUBT,QUBTx,Quantum Computing xStock,xstocks
+solana,XsrisVGB3qU1p3KGR7fg4JuxHkeCpdPtByJpYLB4pbH,AAL,AALx,American Airlines xStock,xstocks
 solana,XsCKGVtLBwZ4Z264jSPgPxzm3w6Sm3UkKv5WgHd3ike,FRHC,FRHCx,Freedom xStock,xstocks
 solana,XsESMQjWyDczCfiJ3QDjZEiaKwp1uXYp3TMZ6viuLcm,DRAM,DRAMx,Storage ETF (Roundhill) xStock,xstocks
 solana,XsVEdRV17tPdXHamAi6TVFjyeSRHnCjdY5GXqAaevuk,MVLL,MVLLx,Marvell 2x Long ETF xStock,xstocks
@@ -44,6 +46,7 @@ solana,XsnhgGRQwhExfS2bmWzR6EYddKGPRGDEjeJsatkmKqU,SKHY,SKHYx,SK hynix xStock,xs
 solana,XsBE7iAzaJEBpSwG5JZ7zQTWNgTaerweBy7nJCachaJ,BKR,BKRx,Baker Hughes xStock,xstocks
 solana,XsVT5d6jAm7dTcwz9o5jCUVrpdd1t86WLf4U7wb9mxs,FDXF,FDXFx,FedEx Freight xStock,xstocks
 solana,XsXEEJX7WoXfre8ZqYx1M1yXnEwd1Ww3YhvfESA2DzE,RDDT,RDDTx,Reddit xStock,xstocks
+solana,XsoVbMATH8hMemisZZvGCc9YEkve3Yiirr2VtinKTuw,CPNG,CPNGx,Coupang xStock,xstocks
 solana,XsuW1yxtbifjEYojFLmoavTWBT7hsuUXXeReAWK9X91,DASH,DASHx,DoorDash xStock,xstocks
 solana,Xs12gqhuCeC9gpUdN6uDJQfpyKNf9Y4uK2TKY6c7NrZ,MDB,MDBx,MongoDB xStock,xstocks
 solana,XscSc1zjbVizEnhCzzehJ9fzztm3WRKdn9pjmriKDuN,ABNB,ABNBx,Airbnb xStock,xstocks
@@ -54,15 +57,22 @@ solana,Xsipo31rLh5EqPMR2cArn6kVPAD83C6rxbmCrT9Wu5u,SOFI,SOFIx,SoFi Technologies 
 solana,XsYMHtwJcWon5GkPHzdDbCCztKtKzEurJnbydxgjsqS,BSP,BSPx,Bending Spoons xStock,xstocks
 solana,XssvmC28hqLgtT5kf8R8eAv3mejy4XftJ6MXB8QywTa,TTWO,TTWOx,Take-Two Interactive Software xStock,xstocks
 solana,XsuJLDjTibUFnh1gNgnXeDSjQTVffnaWFKzUht5rVvc,ALAB,ALABx,Astera Labs xStock,xstocks
+solana,XsXzXSMoSdF3gczdPhECXHN3TwfkUpNkthUvpEJVbDn,KEYS,KEYSx,Keysight Technologies xStock,xstocks
 solana,XsipFyePxrgwZJrX4s26RJ25cqwpkfn6ec8JLy26w5b,COHR,COHRx,Coherent xStock,xstocks
 solana,Xszp97B7zgeyNUFkymHdxXp3Y5KTZ1rzd2bAL9TW34t,HPE,HPEx,Hewlett Packard Enterprise xStock,xstocks
 solana,Xs3QCTNpPWTFYRQ9yPv9gsvWKNJGk45UQ1bb1w7xznc,SNOW,SNOWx,Snowflake xStock,xstocks
 solana,XsBnEFd2EtpwBRNVfN8qLZcVUnuqXRaGCSEEFChLfxL,NOW,NOWx,ServiceNow xStock,xstocks
+solana,XssULacY8D3z3a8HoQuLid8wdJHcZLGpSST9MkNFzox,LMT,LMTx,Lockheed Martin xStock,xstocks
+solana,Xs9gd8SGbYQn9kkUYQayn46BdqQbvvUshEF6ZpRAzM7,SBUX,SBUXx,Starbucks xStock,xstocks
+solana,Xstd4ems8vhfGwTngpXCzgnSvJ4oD7E5gExUue2KEZX,COF,COFx,Capital One Financial xStock,xstocks
 solana,Xsg3UgvjxpUgV3WZx9Wt9deLx7qvKYp6ZLY6xMY2Dfq,GLW,GLWx,Corning xStock,xstocks
 solana,XsBcnKnZMsPaerLiUQ4eMFy4Fjysot4RugYXYDjiqCP,BA,BAx,Boeing xStock,xstocks
+solana,Xs4VKGG8TTan8UN3mC1ufsDMamBtBLE4Ahfkyv2tfuy,VZ,VZx,Verizon Communications xStock,xstocks
 solana,XsUUG8bjFN2KvzLTpzavvEKdAjMAeLTZiTeAQJ9uhvB,QCOM,QCOMx,Qualcomm xStock,xstocks
 solana,XsmopJuh6C6uNFJa3KaVoYqEtrf3Y7M5LYwRLKLER3h,WDC,WDCx,Western Digital xStock,xstocks
 solana,XsfsBjSZoXXKJsxoSt8TyLYsjhBAKFaDPZTCQbFRirP,GE,GEx,GE Aerospace xStock,xstocks
+solana,XspHXejQ3A4VeimAqR1mAkvgTWgpmmoNR5CUhwCqzqr,WFC,WFCx,Wells Fargo xStock,xstocks
+solana,XsRvd1meWQ9kW1SrZPa1jokQqmBoPWWjd6wGTgdp5E6,CAT,CATx,Caterpillar xStock,xstocks
 solana,Xsi8P9r7ZWDBBnBj9JTfnKWqyKNV19X2CQPWQsGdjnS,BOT,BOTx,RoboStrategy xStock,xstocks
 solana,Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8,SPCX,SPCXx,SpaceX xStock,xstocks
 solana,XsGAnis8BY5TLxEGdPY1LeeqY1DHPcUkkBQWRyQaJya,ENHA,ENHAx,Enhanced Group xStock,xstocks
@@ -155,10 +165,12 @@ solana,XsafvsGtzFqqHgTnA3aPC83EAMkacU5mcGtcSayhpVV,TSM,TSMx,TSMC xStock,xstocks
 solana,Xs4uNhvBDAcp2mz3g9XR5q3vzLgmF1ANWxJgWk2d5u3,WEN,WENx,Wendy's xStock,xstocks
 solana,Xs1CqRVt2mGVfMSHf7M6cDhkjpw8HDF14XbQNzDnGg4,DUOL,DUOLx,Duolingo xStock,xstocks
 solana,XsR4LAtaBgTKTRUhiijY1ba13nx4bepeEcag2Pr4dZ1,ASTS,ASTSx,AST SpaceMobile xStock,xstocks
+solana,XsiRaD8qZm1P3KViowDYFS8rZ8BYT2g7ZEeyztthRye,COST,COSTx,Costco xStock,xstocks
 solana,XshWQWYVp5ff8CrAEsGmLVKD47nBWi3Ygn5v8wXK27G,PYPL,PYPLx,PayPal xStock,xstocks
 solana,Xsn3H7ACEpSF2ULxeiD6kW4jRZXpurh8ZPttyfoS56W,CLSK,CLSKx,CleanSpark xStock,xstocks
 solana,XsEoih2x6nZuUjFwzGoba6MFmtzCkzW2c4YAm6baQbq,SBET,SBETx,SharpLink Gaming xStock,xstocks
 solana,XsAsZLF4MmsvS1sDxRMrUz7REjHfwbC9UAMXSRBqgEB,UBER,UBERx,Uber xStock,xstocks
+solana,Xs5ywCCaayf3TFdxFxuJCr25XMoqY6vdfJKkSHE4D6r,BLK,BLKx,BlackRock xStock,xstocks
 solana,XsDZMGEU8zadWFCkTtPBoPWYcUX3JHVmghnwf2Mve2q,ADBE,ADBEx,Adobe xStock,xstocks
 solana,XsuwUbQSzCJN2wZabD1Gxf1MER2Ypa7hMzVMYB2WawJ,WULF,WULFx,TeraWulf xStock,xstocks
 solana,Xs31mE5EiqjSHEaiX9QDKCN6NvSGCqpJ6f1FNq2wri5,RIOT,RIOTx,Riot Platforms xStock,xstocks
@@ -241,30 +253,38 @@ bsc,0x0ed2e3180edf393e6bf8db124bd15ddd54de150a,AVGO,AVGOon,Broadcom (Ondo Tokeni
 bsc,0xd5964f3fcee8d649995ab88f04b8982539c282d2,BABA,BABAon,Alibaba (Ondo Tokenized),ondo
 bsc,0xf21132a811ad1a878e21af60f64d4e690c9daa42,BA,BAon,Boeing (Ondo Tokenized),ondo
 bsc,0x467e59ce5d5fe01686d4a80dd1e1dae13549aa6c,BIDU,BIDUon,Baidu (Ondo Tokenized),ondo
+bsc,0x24f5471183ea549987f245d6ce236b6108869c92,BLK,BLKon,"Blackrock, Inc. (Ondo Tokenized)",ondo
 bsc,0xf8589b526fdd65f7f301c605a6e04f0f1b4b3620,COIN,COINon,Coinbase (Ondo Tokenized),ondo
+bsc,0x34375f826fd3dd4e15f883d4f4786bb45eb705ac,COST,COSTon,Costco (Ondo Tokenized),ondo
 bsc,0x992879cd8ce0c312d98648875b5a8d6d042cbf34,CRCL,CRCLon,Circle Internet Group (Ondo Tokenized),ondo
 bsc,0xd04a2bb053277721a8321d7441eed5b42fdf7250,CRM,CRMon,Salesforce (Ondo Tokenized),ondo
 bsc,0x34304f2f7cc487eb4186e6d69f5905a613474aa2,CSCO,CSCOon,Cisco Systems (Ondo Tokenized),ondo
 bsc,0xd3113a0ad20a46f6a662c63fe8e637f7713e59c7,CVX,CVXon,Chevron (Ondo Tokenized),ondo
 bsc,0x7567c2a46bce46373b454682f3d95e6535bde144,DASH,DASHon,DoorDash (Ondo Tokenized),ondo
 bsc,0x00c81d35eddf44c75d4db9e07bdcdc236eb0ebcf,EEM,EEMon,iShares MSCI Emerging Markets ETF (Ondo Tokenized),ondo
+bsc,0x5acf40056ed51c8bbcd1b125ef803581ac89a627,FUTU,FUTUon,Futu Holdings (Ondo Tokenized),ondo
 bsc,0x5151a22421ed4277f1e4ca4785a07b035d548a36,GE,GEon,General Electric (Ondo Tokenized),ondo
 bsc,0xdabb9aff4cf02f26d2014e4ca9f94ac6fe6572a3,GME,GMEon,GameStop (Ondo Tokenized),ondo
 bsc,0x091fc7778e6932d4009b087b191d1ee3bac5729a,GOOGL,GOOGLon,Alphabet Class A (Ondo Tokenized),ondo
 bsc,0x0d4f9b25f81163fb4840ba4f434672543823000c,GS,GSon,Goldman Sachs (Ondo Tokenized),ondo
 bsc,0x4693f6f5ef257381a28afd0673e64d8b32d5c6ad,HIMS,HIMSon,Hims & Hers Health (Ondo Tokenized),ondo
 bsc,0x19601179a60f55ff6636f5d1a8b6671053bd60a8,HOOD,HOODon,Robinhood Markets (Ondo Tokenized),ondo
+bsc,0x0dae81a905b645a3d1e67129b89cd0acda224e9a,HYG,HYGon,iBoxx $ High Yield Corporate Bond ETF (Ondo Tokenized),ondo
 bsc,0xcb2a0f46f67dc4c58a316f1c008edef5c2311795,IAU,IAUon,iShares Gold Trust (Ondo Tokenized),ondo
 bsc,0xe8ff70859ce4cbd72e4352b4fb45f5bf39d07464,IBM,IBMon,IBM (Ondo Tokenized),ondo
 bsc,0x918008c3d29496c37b478b611967beaca365af36,IEFA,IEFAon,iShares Core MSCI EAFE ETF (Ondo Tokenized),ondo
 bsc,0x22092c94a91d019ad15536725598b0a6be0a73c0,IEMG,IEMGon,iShares Core MSCI Emerging Markets ETF (Ondo Tokenized),ondo
+bsc,0x167e93a849a0cc479769132552b99aa1cfa0948c,IJH,IJHon,iShares Core S&P MidCap ETF (Ondo Tokenized),ondo
 bsc,0xa528caaa2f96090e379d43f90834c75df54d6e74,INTC,INTCon,Intel (Ondo Tokenized),ondo
+bsc,0x1104eb7e85e25eb45f88e638b0c27a06c1a91cb2,IVV,IVVon,iShares Core S&P 500 ETF (Ondo Tokenized),ondo
+bsc,0x40755f06ab7f8de1ab3a9413b1ef562d63de19b1,IWF,IWFon,iShares Russell 1000 Growth ETF (Ondo Tokenized),ondo
 bsc,0x500eafc69b68acd6f27064f9b75f1c7d91cc4d9f,IWM,IWMon,iShares Russell 2000 ETF (Ondo Tokenized),ondo
 bsc,0xe92be960ae64f6a914ca77014cac9e56de7f36c1,JD,JDon,JD.com (Ondo Tokenized),ondo
 bsc,0x317bf42b43a394860718266dec445dcc9fd9da49,JPM,JPMon,JPMorgan Chase (Ondo Tokenized),ondo
 bsc,0x405f38b90bebf1259062cf29da299f3398662bcb,KO,KOon,Coca-Cola (Ondo Tokenized),ondo
 bsc,0xe1743616f705954620aa351465c8885fbde5a8a9,LIN,LINon,Linde plc (Ondo Tokenized),ondo
 bsc,0x341d31b2be1fee9c00e395a62ba41837f4322eed,LLY,LLYon,Eli Lilly (Ondo Tokenized),ondo
+bsc,0xd09f7b75b9659b864c6f82bb00ff096f9d277998,LMT,LMTon,Lockheed (Ondo Tokenized),ondo
 bsc,0xd226d8170ee38793430c7dec6903df4b818bb74c,MARA,MARAon,MARA Holdings (Ondo Tokenized),ondo
 bsc,0x995add4ba29a628a57930a8a185c62ca044ec090,MCD,MCDon,McDonald's (Ondo Tokenized),ondo
 bsc,0x60a8f8e05200ff73afde9e2cae819bf1605f0bdd,MELI,MELIon,MercadoLibre (Ondo Tokenized),ondo
@@ -291,17 +311,21 @@ bsc,0x0cde6936d305d5b34667fc46425e852efd73559a,QQQ,QQQon,Invesco QQQ (Ondo Token
 bsc,0x4da12f47578ef89c76179b760c778e70b668f80b,RDDT,RDDTon,Reddit (Ondo Tokenized),ondo
 bsc,0xc4a88a72b848255fd24da3c1ad6755d980535fb1,RIOT,RIOTon,Riot Platforms (Ondo Tokenized),ondo
 bsc,0x99e01f02d66455bb106d91d469c9eaf6ab4904f6,SBET,SBETon,SharpLink Gaming (Ondo Tokenized),ondo
+bsc,0x94d7754541b829a87321d56121bc544167ac490d,SBUX,SBUXon,Starbucks (Ondo Tokenized),ondo
 bsc,0x8b872732b07be325a8803cdb480d9d20b6f8d11b,SLV,SLVon,iShares Silver Trust (Ondo Tokenized),ondo
 bsc,0xc142ba8ccd36d80c3a001342fb83e4c3d218a873,SMCI,SMCIon,Super Micro Computer (Ondo Tokenized),ondo
 bsc,0x138ed6833ff4e8811e1fea0d005e13726c8886f9,SNOW,SNOWon,Snowflake (Ondo Tokenized),ondo
 bsc,0x55b370b704240a914f42b5bbb3195431c031f9f8,SPGI,SPGIon,S&P Global (Ondo Tokenized),ondo
 bsc,0x6a708ead771238919d85930b5a0f10454e1c331a,SPY,SPYon,SPDR S&P 500 ETF (Ondo Tokenized),ondo
 bsc,0xf69e40069ac227c11459e3f4e8a446b3401616b6,TLT,TLTon,iShares 20+ Year Treasury Bond ETF (Ondo Tokenized),ondo
+bsc,0xecc1299f183b6a720a6f4729bf24f82cd8d50828,TM,TMon,Toyota (Ondo Tokenized),ondo
 bsc,0x2494b603319d4d9f9715c9f4496d9e0364b59d93,TSLA,TSLAon,Tesla (Ondo Tokenized),ondo
 bsc,0xc37042a7a4fa510d8884a433762ab87257b91965,TSM,TSMon,Taiwan Semiconductor Manufacturing (Ondo Tokenized),ondo
 bsc,0xde9d6036fca870f7efc5a82722ae694c371ac909,UBER,UBERon,Uber (Ondo Tokenized),ondo
 bsc,0x3385cb29cca0ac66f5d2354d13ef977b49a2510f,UNH,UNHon,UnitedHealth (Ondo Tokenized),ondo
 bsc,0x1cde419fae0ef7f7931ae3e29e5f411c8c5e5fa1,V,Von,Visa (Ondo Tokenized),ondo
+bsc,0x629520dee1620def11596f84e85de9f1ff653012,WFC,WFCon,Wells Fargo (Ondo Tokenized),ondo
+bsc,0x02d608506ca0048d0d991a11f1e7fb8cad1e44f8,AAL,AALon,American Airlines Group (Ondo Tokenized),ondo
 bsc,0x8677abad7b458bf16a0fb2676dfc7d3f55ac202a,ABBV,ABBVon,AbbVie (Ondo Tokenized),ondo
 bsc,0x5ecc352c4640f1d26bd231dbbd171f40f7d0eec6,AMAT,AMATon,Applied Materials (Ondo Tokenized),ondo
 bsc,0x1d7b5e06fdbe4fd33f5c64c081e32b5d539751d0,AMC,AMCon,AMC Entertainment (Ondo Tokenized),ondo
@@ -309,10 +333,14 @@ bsc,0x538e2838f9ebc9b891399df4a8dcc42890d9dc20,ANET,ANETon,Arista Networks (Ondo
 bsc,0xd615468088b19fb9d4f03cb3ce9e33876ff3db99,BAC,BACon,Bank of America (Ondo Tokenized),ondo
 bsc,0x91fc7371d6de682a1e8cfcb4eb7da693312a03a4,BILI,BILIon,Bilibili (Ondo Tokenized),ondo
 bsc,0x52ad57a7ea642e99a892afc79e937b383f1b59e9,BMNR,BMNRon,BitMine Immersion Technologies (Ondo Tokenized),ondo
+bsc,0x274b0cb6db9473245a31cdea9b789786f4108e4b,CAT,CATon,Caterpillar (Ondo Tokenized),ondo
 bsc,0x65d84f0990b7394209d591380c2952c83d778aa3,CEG,CEGon,Constellation Energy (Ondo Tokenized),ondo
 bsc,0xdad07d0ca26ed4109bc00893dbee3ed4ce8ce2a4,CIFR,CIFRon,Cipher Mining (Ondo Tokenized),ondo
+bsc,0x53a8c5fc5643b437779742f494691e6b7c660a8b,COF,COFon,Capital One (Ondo Tokenized),ondo
 bsc,0xec93fe7ff4b09ca3ccafbc4cc9615e62be412780,COPX,COPXon,Global X Copper Miners ETF (Ondo Tokenized),ondo
+bsc,0x19904bc04c09e5d29ed216ddd105bdf103a0ba2d,CPNG,CPNGon,Coupang (Ondo Tokenized),ondo
 bsc,0xe6837794fbc6dd024733a1a31f86061296fa2752,CRWD,CRWDon,CrowdStrike (Ondo Tokenized),ondo
+bsc,0x620477782cea4c4171165396f8014edef83a13da,FIGR,FIGRon,Figure Technology Solutions (Ondo Tokenized),ondo
 bsc,0xfa9a1e901085e269f6d428f79cd5252d8b919344,GLD,GLDon,SPDR Gold Shares (Ondo Tokenized),ondo
 bsc,0x8fd70ee385f470c8d6fda2d93a4e49c849bac6a6,IREN,IRENon,IREN (Ondo Tokenized),ondo
 bsc,0x84719a1082ed487c7eeac7d69885e3cc2009ea78,JAAA,JAAAon,Janus Henderson AAA CLO ETF (Ondo Tokenized),ondo
@@ -323,12 +351,14 @@ bsc,0x35895a1fa1aff7fb3204fb01257409fd75acb24c,LRCX,LRCXon,Lam Research (Ondo To
 bsc,0x869027261075c3c239d6a26842579b93802606f4,MRK,MRKon,Merck (Ondo Tokenized),ondo
 bsc,0x01486675da0764ee780ea7cb65c33062e9b2d28c,MRNA,MRNAon,Moderna (Ondo Tokenized),ondo
 bsc,0xc6f9edbee6042a237d72493bbda3ee2c3c62f708,NIO,NIOon,NIO (Ondo Tokenized),ondo
+bsc,0x282973969118f9fe39bf2ff3d8dd1efee82ccb11,NTES,NTESon,NetEase (Ondo Tokenized),ondo
 bsc,0xaf6c03acf72355ce98d0741302b78870b376428c,OKLO,OKLOon,Oklo (Ondo Tokenized),ondo
 bsc,0xd85d4ce29b4ca361ff72ef0e53d6236e334c5db6,ONDS,ONDSon,Ondas Holdings (Ondo Tokenized),ondo
 bsc,0xa09699fc0cbb1f85128450a0ff6a3c4d3a7e7b9b,OPEN,OPENon,Opendoor Technologies (Ondo Tokenized),ondo
 bsc,0x3fcd741646a9790635b938cdb69af5df356cbaab,PALL,PALLon,abrdn Physical Palladium Shares ETF (Ondo Tokenized),ondo
 bsc,0xf3e82ea164cb344b2b11bad4c24b0ea4f7ba4714,PDD,PDDon,PDD Holdings (Ondo Tokenized),ondo
 bsc,0x4752ae8f910b25e64e4406eaad50c1b4e8de7e6d,PLUG,PLUGon,Plug Power (Ondo Tokenized),ondo
+bsc,0x3802dc739ef9e226f36421a9c15efa519153bbbe,PSQ,PSQon,ProShares Short QQQ (Ondo Tokenized),ondo
 bsc,0xc16f47c4a7ed39372b9a0e3e2016cede9b4cb83a,REMX,REMXon,VanEck Rare Earth and Strategic Metals ETF (Ondo Tokenized),ondo
 bsc,0xc008c5f579ec1450f20099c39f587547e27c7523,SGOV,SGOVon,iShares 0-3 Month Treasury Bond ETF (Ondo Tokenized),ondo
 bsc,0x71507068e98049cba81e9bbc8d901e4a2f4222eb,SOFI,SOFIon,SoFi Technologies (Ondo Tokenized),ondo
@@ -342,18 +372,22 @@ bsc,0x94174e3d1335db402dd03a092f7aa7ac2cb32be4,USO,USOon,United States Oil Fund 
 bsc,0x9cea8a7be1ab0320b709d368ad60d8500f55995f,VRT,VRTon,Vertiv (Ondo Tokenized),ondo
 bsc,0xf2c24c47805f4f72d3919c8674bfdd401505794b,VST,VSTon,Vistra (Ondo Tokenized),ondo
 bsc,0x158734153f354cb326ee690c3d55f810dcb0fc90,VTI,VTIon,Vanguard Total Stock Market ETF (Ondo Tokenized),ondo
+bsc,0xa3b089c886e6d721f49def8e050f3b9d4362560b,VZ,VZon,Verizon (Ondo Tokenized),ondo
 bsc,0xad56701d9e57957e28e546db7db508a16d4f86cc,WULF,WULFon,Terawulf (Ondo Tokenized),ondo
 bsc,0x4d209d275e3492ac08497a7a42915899c4dd5e86,XOM,XOMon,Exxon Mobil (Ondo Tokenized),ondo
 bsc,0x5fa699c0c1319b8d86489af77dfde4fa97b47df8,BTGO,BTGOon,BitGo Holdings (Ondo Tokenized),ondo
 bsc,0x18de24acb876c0b8392d9c55583bb21c0355980b,APLD,APLDon,Applied Digital (Ondo Tokenized),ondo
 bsc,0x45abf29515bc23f8c0ed2a06584444ce473a75fb,ASTS,ASTSon,AST SpaceMobile (Ondo Tokenized),ondo
+bsc,0x5f2d37192576a6804f44722eb828e280d5fb43dc,BNO,BNOon,US Brent Oil Fund (Ondo Tokenized),ondo
 bsc,0x0585756aafb241b0f8a9df62db26c566091bde0b,COHR,COHRon,Coherent (Ondo Tokenized),ondo
 bsc,0x76e39171cb665a35981e744e2ceb7012f76caeac,CRWV,CRWVon,CoreWeave (Ondo Tokenized),ondo
+bsc,0x5a9d924fc336a5ec8cf3b1909aa660533b50b015,ENLV,ENLVon,Enlivex Therapeutics (Ondo Tokenized),ondo
 bsc,0x4697b2a050f7b5a8e1ebc27c325f9d78d094f041,ETN,ETNon,Eaton (Ondo Tokenized),ondo
 bsc,0x82715299f3f132fb85f3de1f7e8fafd3d79f3eb5,EWJ,EWJon,iShares MSCI Japan ETF (Ondo Tokenized),ondo
 bsc,0x12b7adc48416a103f63e7e6210f62c81dfb91fd0,EWY,EWYon,iShares MSCI South Korea ETF (Ondo Tokenized),ondo
 bsc,0x9876f4b879cde9aa49ffd260034a0698b7b33a49,EWZ,EWZon,iShares MSCI Brazil ETF (Ondo Tokenized),ondo
 bsc,0xee0d57462f20434030b8262204c00c0ea0399c41,FGDL,FGDLon,Franklin Responsibly Sourced Gold ETF (Ondo Tokenized),ondo
+bsc,0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1,FXI,FXIon,iShares China Large-Cap ETF (Ondo Tokenized),ondo
 bsc,0x2aea1d415d45ccf3eabe565d45dcaf4ea2035b9c,GEV,GEVon,GE Vernova (Ondo Tokenized),ondo
 bsc,0xf98b89825233808cd37706a53d2b4ae3e359d442,GLXY,GLXYon,Galaxy Digital (Ondo Tokenized),ondo
 bsc,0x88b90f45bd6a4f97f7d85d280ed64a40880e4935,ITA,ITAon,iShares US Aerospace and Defense ETF (Ondo Tokenized),ondo
@@ -365,9 +399,11 @@ bsc,0xb4d695569236273745b4cd54b539b1b9cc1513af,RKLB,RKLBon,Rocket Lab (Ondo Toke
 bsc,0x4fd67cb8cfedc718bac984b5936abe3330d0a2a4,SNDK,SNDKon,SanDisk (Ondo Tokenized),ondo
 bsc,0x2a3cbf64c8181db4a25d41d4d7a7db9984c59dac,SOXX,SOXXon,iShares Semiconductor ETF (Ondo Tokenized),ondo
 bsc,0x966ebcba3c51e81f5cf159a1eabefd2327ab5e8d,STX,STXon,Seagate (Ondo Tokenized),ondo
+bsc,0xa5351c9bf08055e03642b6b8649a0f7e895501bf,UNG,UNGon,US Natural Gas Fund (Ondo Tokenized),ondo
 bsc,0xc7806943663158d68740a14ab0b270bd60bde87d,URA,URAon,Global X Uranium ETF (Ondo Tokenized),ondo
 bsc,0xceb29848d04ad3cb46e1fe8e45b82ffac39d797d,WDC,WDCon,Western Digital (Ondo Tokenized),ondo
 bsc,0x68b07cef227cea1b2b6683921c8c825cd5c69ec7,IBIT,IBITon,iShares Bitcoin Trust (Ondo Tokenized),ondo
+bsc,0x04b16ff1f9673146f68aa5d5f57aa45adcf068e1,ETHA,ETHAon,iShares Ethereum Trust ETF (Ondo Tokenized),ondo
 bsc,0x71e9dc9debc18650bd2342b93623b88c2ad00c89,STRC,STRCon,Strategy Stretch Preferred (Ondo Tokenized),ondo
 bsc,0x25a4dbae9a0cd8c75656d6b50ffdf4900cc20d8f,GLW,GLWon,Corning (Ondo Tokenized),ondo
 bsc,0x0facafb97ffdba3cae88512070af49bd30674cd9,LITE,LITEon,Lumentum Holdings (Ondo Tokenized),ondo
@@ -376,6 +412,7 @@ bsc,0x0c50323af81d5c33822c6add256fb9093d42bc74,AXTI,AXTIon,AXT (Ondo Tokenized),
 bsc,0x55b56cc2cdcbc2c58668f72663be7599a46ed79f,WOLF,WOLFon,Wolfspeed (Ondo Tokenized),ondo
 bsc,0xfeb0793eea97585eb3a541f3fd53450d225b2b87,NET,NETon,Cloudflare (Ondo Tokenized),ondo
 bsc,0x2206e07410a8fe9ef595e7184b2e9d160fdb7211,USAR,USARon,USA Rare Earth (Ondo Tokenized),ondo
+bsc,0x6cf3b84f0ba4d86d9f6987812a11db2c447d9483,HIMX,HIMXon,Himax Technologies (Ondo Tokenized),ondo
 bsc,0x6f040fc3061374304bddbfdae9d688d7c868c785,TER,TERon,Teradyne (Ondo Tokenized),ondo
 bsc,0xe9518cb0010c717db69001f1418eff9e97330137,NOK,NOKon,Nokia (Ondo Tokenized),ondo
 bsc,0xf9015e0b3ab4ddd216f522d6150db826c9be83f8,PL,PLon,Planet Labs (Ondo Tokenized),ondo
@@ -400,13 +437,19 @@ bsc,0x2418c2e1ae3b8d767594b3974d32610743f88155,PWR,PWRon,Quanta Services (Ondo T
 bsc,0x25ed86472cf3012607dc6576c58e6432968255c2,CORZ,CORZon,Core Scientific (Ondo Tokenized),ondo
 bsc,0x3a82f1c847cc55e52e597fd81c63a812c6722541,HUT,HUTon,Hut 8 (Ondo Tokenized),ondo
 bsc,0xb56b7c2f9988448790b0f78697f405ab5e8597e6,NVTS,NVTSon,Navitas Semiconductor (Ondo Tokenized),ondo
+bsc,0xa2a97e3d6140e8ccd058f3b84230f3e1a349b1a3,AG,AGon,First Majestic Silver (Ondo Tokenized),ondo
 bsc,0x15688f10470dfddcb4e2d60cd2acfd3ec418317a,SOXQ,SOXQon,Invesco PHLX Semiconductor ETF (Ondo Tokenized),ondo
 bsc,0xb943c8a0d77b656daf5244da060d647fd9152289,SOXL,SOXLon,Direxion Daily Semi Bull 3X ETF (Ondo Tokenized),ondo
 bsc,0x335dd4112704f108b5ddd8f8a44bd9ed68522a80,SOXS,SOXSon,Direxion Daily Semi Bear 3X ETF (Ondo Tokenized),ondo
+bsc,0x3de956d959726c448649354c6fbca92b82dc5ed7,KEYS,KEYSon,Keysight Technologies (Ondo Tokenized),ondo
 bsc,0xa046c2f0a1ac0a0e8829efc12163ae892ceafac2,IGV,IGVon,iShares Expanded Tech-Software ETF (Ondo Tokenized),ondo
 bsc,0x1eada1306df72a5607827416c1a1307d7056dfff,EXTR,EXTRon,Extreme Networks (Ondo Tokenized),ondo
+bsc,0x4b1c9087a6fe265a36fbf2c591b0986fe1115f50,STNG,STNGon,Scorpio Tankers (Ondo Tokenized),ondo
+bsc,0x660ab35be0f102a1d4d4b60a96ac3abfd345e038,ECO,ECOon,Okeanis Eco Tankers (Ondo Tokenized),ondo
 bsc,0x847ef23a3f99af79a185ce033e1664165b846eea,HSAI,HSAIon,Hesai Group (Ondo Tokenized),ondo
+bsc,0x941e3a7a6fc97b094c63a0348367cf90d93ff090,ALOY,ALOYon,REalloys (Ondo Tokenized),ondo
 bsc,0x087b5761b161429013d41ea54cd2fb6022a21564,DRAM,DRAMon,Roundhill Memory ETF (Ondo Tokenized),ondo
+bsc,0x6a4c1b7aa18638fac4c8e0d1961405e27c25baf1,SIL,SILon,Global X Silver Miners ETF (Ondo Tokenized),ondo
 bsc,0x732823512ba98d1bcde471ca023ee2a0c9f117b7,SATA,SATAon,Strive Preferred (Ondo Tokenized),ondo
 bsc,0xd0a58bc9d88d3ff48c0294cb7e45937d0e41a928,SPCX,SPCXon,SpaceX (Ondo Tokenized),ondo
 bsc,0x4268f2bfb23a7496504aa5ed1ee325248586299f,SKHY,SKHYon,SK Hynix (Ondo Tokenized),ondo
@@ -436,6 +479,7 @@ bsc,0x16cd4fe7e8880ecc3ba222795229e20489fc2c76,MRVL,MRVLB,Marvell Technology (bS
 bsc,0x64748bea17b6d19e242adf20425de2440c656142,LITE,LITEB,Lumentum (bStocks),bstocks
 bsc,0xded1c5fb38c262beb9cff1e1116eff3c5bf278cd,WEN,WENB,Wendy's (bStocks),bstocks
 bsc,0x2e065f65f1699964f4092de1d39a8efe6c8d6f32,STX,STXB,Seagate (bStocks),bstocks
+bsc,0x253905a715d855c99661edc73261134eded405be,TTWO,TTWOB,"Take-Two Interactive Software, Inc（bStocks）",bstocks
 bsc,0x5fd86da9b05abe396fe9d02a4a213a7c00556503,MRNA,MRNAB,Moderna (bStocks),bstocks
 bsc,0xf2ec508422174ee564de98187db9359d318afb6b,DJT,DJTB,Trump Media & Technology Group (bStocks),bstocks
 bsc,0xd721c192d612db77621df57a9fab38418033c02e,QNT,QNTB,Quantinuum (bStocks),bstocks
@@ -492,6 +536,7 @@ bsc,0x3548da95a9effe481e8604664d75e95821e557f5,BMNR,BMNRB,BitMine Immersion Tech
 bsc,0x26e32dab9f844d7256db4195b3a43750272a51e9,EWJ,EWJB,iShares MSCI Japan ETF (bStocks),bstocks
 bsc,0x95b0409679b55c31772daa2fb4bee7b125b77521,PDD,PDDB,PDD Holdings (bStocks),bstocks
 bsc,0x4af1d41cd9dd950dca43984b43aaa2a8702714ac,FLNC,FLNCB,Fluence Energy (bStocks),bstocks
+bsc,0x05296f8ede17a56ff900213b5a973f280f94a599,TENCENT,TENCENTB,Tencent (bStocks) - HK 00700,bstocks
 bsc,0xa304bd78e739c0f777202b3eb73ac3736d1df801,AMAT,AMATB,Applied Materials (bStocks),bstocks
 bsc,0x96e7d606e229448ef817a7f35fd7394c3e15d00c,AMC,AMCB,AMC Entertainment Holdings (bStocks),bstocks
 bsc,0x6e7d451f9d30327d32020f116fa79c23b24e9c8d,CRDO,CRDOB,Credo Technology (bStocks),bstocks
@@ -501,6 +546,7 @@ bsc,0x75fd4cf6f8392e41e70391d60c90c0d5211603a1,AMD,AMDB,Advanced Micro Devices (
 bsc,0x4902c5ebc598265ed2212b559b042de8a5eeec3f,BNC,BNCB,BNB Standard Corporation (bStocks),bstocks
 bsc,0xc5a784b9bc0d9c526a1ef582c107ab2ff1c8fe14,EWZS,EWZSB,iShares MSCI Brazil Small-Cap ETF (bStocks),bstocks
 bsc,0x83f1a739fae6517c4672c5e10c8ea918925eb584,FWDI,FWDIB,Forward Industries (bStocks),bstocks
+bsc,0xe5f1ac04227347fb57542e627c117c1e61b787ea,MINIMAX,MINIMAXB,Minimax (bStocks) - HK 00100,bstocks
 bsc,0x10343ef7da3301493d7ecb647d68a288c6c1db2f,AAOI,AAOIB,Applied Optoelectronics (bStocks),bstocks
 bsc,0x1ffad32d69c5fead99f88c25ca0191edc3757636,KORU,KORUB,South Korea Bull 3X ETF (bStocks),bstocks
 bsc,0x462b5f13b7c7748279358962925c5de83bb9e598,TQQQ,TQQQB,ProShares UltraPro QQQ (bStocks),bstocks
@@ -528,6 +574,7 @@ bsc,0x9bdc8b470dbf89dbcb123587c6f5e49cca3463be,AXTI,AXTIB,AXT (bStocks),bstocks
 bsc,0xb17d6ec90fd85315cd1bbcd330c3ebb07dcc822d,EWZ,EWZB,iShares MSCI Brazil ETF (bStocks),bstocks
 bsc,0xd56eb30d2ea7b5866dc0066d33bbaab36f7e8860,HPE,HPEB,Hewlett Packard (bStocks),bstocks
 bsc,0x2806a561fc1f9259b2d54a281796bde0d92762ae,PYPL,PYPLB,Paypal (bStocks),bstocks
+bsc,0xf4cb91b103f688bac64a97c9eb78253ac20b93a9,ZHIPU,ZHIPUB,Z.AI (bStocks) - HK 02513,bstocks
 bsc,0x814981cf5df4a14d4d7328f9abf0d02e9ed54cd1,CRWD,CRWDB,CrowdStrike (bStocks),bstocks
 bsc,0x3f53de71c126bdabae20f9cd64848d317f6c3238,GOOGL,GOOGLB,Alphabet (bStocks),bstocks
 bsc,0x32c980f38907ace4fac643c3765d9b32842af60f,SECZ,SECZB,Securitize (bStocks),bstocks
