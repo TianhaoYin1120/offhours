@@ -27,6 +27,7 @@ binance:BSPBUSDT,binance,BSPBUSDT,BSPB,USDT,bending-spoons-bstocks-tokenized-sto
 binance:CBRSBUSDT,binance,CBRSBUSDT,CBRSB,USDT,cerebras-bstocks-tokenized-stock,bstocks,CBRS,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:COHRBUSDT,binance,COHRBUSDT,COHRB,USDT,coherent-bstocks-tokenized-stock,bstocks,COHR,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:COINBUSDT,binance,COINBUSDT,COINB,USDT,coinbase-bstocks-tokenized-stock,bstocks,COIN,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
+binance:COSTBUSDT,binance,COSTBUSDT,COSTB,USDT,,bstocks,COST,cex,usd,,,1800,0.0,2026-12-09T22:31:51+00:00,
 binance:CRCLBUSDT,binance,CRCLBUSDT,CRCLB,USDT,circle-internet-group-bstock,bstocks,CRCL,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:CRDOBUSDT,binance,CRDOBUSDT,CRDOB,USDT,credo-technology-bstocks-tokenized-stock,bstocks,CRDO,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:CRMBUSDT,binance,CRMBUSDT,CRMB,USDT,salesforce-bstocks-tokenized-stock,bstocks,CRM,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
@@ -119,7 +120,9 @@ binance:UVXYBUSDT,binance,UVXYBUSDT,UVXYB,USDT,proshares-ultra-vix-short-term-fu
 binance:VSTBUSDT,binance,VSTBUSDT,VSTB,USDT,vistra-corp-bstocks-tokenized-stock,bstocks,VST,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:WDCBUSDT,binance,WDCBUSDT,WDCB,USDT,western-digital-bstocks-tokenized-stock,bstocks,WDC,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 binance:WENBUSDT,binance,WENBUSDT,WENB,USDT,wendy-s-bstocks-tokenized-stock,bstocks,WEN,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
+binance:XIAOMIBUSDT,binance,XIAOMIBUSDT,XIAOMIB,USDT,,bstocks,XIAOMI,cex,usd,,,1800,0.0,2026-12-09T22:31:51+00:00,
 binance:ZHIPUBUSDT,binance,ZHIPUBUSDT,ZHIPUB,USDT,z-ai-bstocks-tokenized-stock,bstocks,ZHIPU,cex,usd,,,1800,0.0,2026-12-02T04:36:13+00:00,
+binance:ZHONGJIBUSDT,binance,ZHONGJIBUSDT,ZHONGJIB,USDT,,bstocks,ZHONGJI,cex,usd,,,1800,0.0,2026-12-09T22:31:51+00:00,
 binance:ZMBUSDT,binance,ZMBUSDT,ZMB,USDT,zoom-bstocks-tokenized-stock,bstocks,ZM,cex,usd,,,1800,0.0,2026-11-20T11:40:51+00:00,
 dex-base:0x00baeedb7f9e7c990af09fc882cf92778f652444,dex-base,0x00baeedb7f9e7c990af09fc882cf92778f652444,GOOGLc,USDC,,coinbase,GOOGL,dex,usd,base,base,900,9507.4301140261,2026-11-26T10:53:31+00:00,0xb2000000000000000000002d0ba3164cc74f58b7
 dex-base:0x013fcb940735d17c81d3b91557acc62da723d9d5,dex-base,0x013fcb940735d17c81d3b91557acc62da723d9d5,ULc,USDC,,coinbase,UL,dex,usd,base,base,900,0.0,2026-11-26T10:53:31+00:00,0xb200000000000000000000349ef3aa93a0897476

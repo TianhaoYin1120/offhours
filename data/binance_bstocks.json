@@ -27,6 +27,7 @@
   "CBRSB": "Cerebras (bStocks)",
   "COHRB": "Coherent (bStocks)",
   "COINB": "Coinbase (bStocks)",
+  "COSTB": "Costco (bStocks)",
   "CRCLB": "Circle Internet Group (bStocks)",
   "CRDOB": "Credo Technology (bStocks)",
   "CRMB": "Salesforce (bStocks)",
@@ -119,6 +120,8 @@
   "VSTB": "Vistra Corp (bStocks)",
   "WDCB": "Western Digital (bStocks)",
   "WENB": "Wendy's (bStocks)",
+  "XIAOMIB": "Xiaomi Corp (bStocks) - HK 01810",
   "ZHIPUB": "Z.AI (bStocks) - HK 02513",
+  "ZHONGJIB": "Zhongji Innolight Co Ltd (bStocks) - HK 03308",
   "ZMB": "Zoom (bStocks)"
 }
