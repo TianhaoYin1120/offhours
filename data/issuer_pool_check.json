@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-04T16:15:29+00:00",
+  "checked_at": "2026-12-12T00:49:17+00:00",
   "networks": {
     "base": {
-      "reported_pools": 339,
-      "tracked_pools": 209,
-      "reported_usd": 199315738.08,
-      "tracked_usd": 199121311.01
+      "reported_pools": 319,
+      "tracked_pools": 210,
+      "reported_usd": 173295913.34,
+      "tracked_usd": 173147231.21
     },
     "eth": {
-      "reported_pools": 206,
-      "tracked_pools": 116,
-      "reported_usd": 4034594.78,
-      "tracked_usd": 2886507.67
+      "reported_pools": 219,
+      "tracked_pools": 129,
+      "reported_usd": 2847177.1,
+      "tracked_usd": 1621596.13
     }
   }
 }
