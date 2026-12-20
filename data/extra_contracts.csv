@@ -1,4 +1,9 @@
 network,address,ticker,symbol,name,family
+solana,XsJBX1kSf58ymLVKFSm2MkbLtsPiVRMWTvkvF7TSiVT,BABA,BABAx,Alibaba xStock,xstocks
+solana,XsvsSHRUz5dAmUGH9jvVnkEZRcLkgo7uJf1VWhSuVLk,EWZ,EWZx,iShares MSCI Brazil ETF xStock,xstocks
+solana,Xss5mnWWwgwVc6d7dibSqcb43fbmjXAnuRaJ6ZF2iXQ,NTES,NTESx,NetEase xStock,xstocks
+solana,XsBPCyiRanUFCw5zd3m9EUGWMZZRhtpavZ5SWPdTWM6,BB,BBx,BlackBerry xStock,xstocks
+solana,Xsb9Hu9KkxJxMNoaogz7UYsNS3VHvLCqwT9S1mRyVGE,UVXY,UVXYx,ProShares Ultra VIX Short-Term Futures ETF xStock,xstocks
 solana,XsaXKP7GaPDA3bLwtuFoZ2oGsaukfeS1v2U1xUeqwrp,EWJ,EWJx,iShares MSCI Japan ETF xStock,xstocks
 solana,XsNZ125wJDfhqhdSuGMeVCWgP26pYsY5ZRtiAfKtU2d,TMF,TMFx,Direxion Daily 20 Year Treasury Bull 3X ETF xStock,xstocks
 solana,XstnmTaJXkobEbbs7AgmGLBsBeWyHTSJAFcJ6BF6ycs,JD,JDx,JD.com xStock,xstocks
@@ -23,6 +28,7 @@ solana,XswM1GWRLNrUQWCXrcJDpwzpTFnzgB5U1NNpLGzTm1s,SOUN,SOUNx,SoundHound AI xSto
 solana,XsV4wp56vcokXjRWaeBxhf5PrYLtGtNxWDa9KddWGcx,HTZ,HTZx,Hertz Global xStock,xstocks
 solana,Xsc5BxL1ucvrQNXZqW3CT8M9gWTko1LPSLLkSVzGe9h,FLNC,FLNCx,Fluence Energy xStock,xstocks
 solana,XsRJiWgqGJrDaidERfWfdZkaxdA4VPjVEqN6XFctpp3,QUBT,QUBTx,Quantum Computing xStock,xstocks
+solana,XsiAD92p2UdtNxmZi5piyhsLarB8exRdKtCtWxv5XQd,BYD,BYDx,Boyd Gaming xStock,xstocks
 solana,XsrisVGB3qU1p3KGR7fg4JuxHkeCpdPtByJpYLB4pbH,AAL,AALx,American Airlines xStock,xstocks
 solana,XsrdBxdbyFTuZzQLs6isMzWAFiLVHdAzBA3mx5zVoyN,VICR,VICRx,Vicor xStock,xstocks
 solana,XsCKGVtLBwZ4Z264jSPgPxzm3w6Sm3UkKv5WgHd3ike,FRHC,FRHCx,Freedom xStock,xstocks
@@ -50,6 +56,7 @@ solana,XsnhgGRQwhExfS2bmWzR6EYddKGPRGDEjeJsatkmKqU,SKHY,SKHYx,SK hynix xStock,xs
 solana,XsBE7iAzaJEBpSwG5JZ7zQTWNgTaerweBy7nJCachaJ,BKR,BKRx,Baker Hughes xStock,xstocks
 solana,XsVT5d6jAm7dTcwz9o5jCUVrpdd1t86WLf4U7wb9mxs,FDXF,FDXFx,FedEx Freight xStock,xstocks
 solana,XsXEEJX7WoXfre8ZqYx1M1yXnEwd1Ww3YhvfESA2DzE,RDDT,RDDTx,Reddit xStock,xstocks
+solana,XsLhefHBtc8r9nStXgXtu9tHeEWYRXxSXrpbnfwTJ7v,TEAM,TEAMx,Atlassian xStock,xstocks
 solana,XsoVbMATH8hMemisZZvGCc9YEkve3Yiirr2VtinKTuw,CPNG,CPNGx,Coupang xStock,xstocks
 solana,XsuW1yxtbifjEYojFLmoavTWBT7hsuUXXeReAWK9X91,DASH,DASHx,DoorDash xStock,xstocks
 solana,Xs12gqhuCeC9gpUdN6uDJQfpyKNf9Y4uK2TKY6c7NrZ,MDB,MDBx,MongoDB xStock,xstocks
@@ -71,6 +78,7 @@ solana,XsBnEFd2EtpwBRNVfN8qLZcVUnuqXRaGCSEEFChLfxL,NOW,NOWx,ServiceNow xStock,xs
 solana,XssULacY8D3z3a8HoQuLid8wdJHcZLGpSST9MkNFzox,LMT,LMTx,Lockheed Martin xStock,xstocks
 solana,Xs9gd8SGbYQn9kkUYQayn46BdqQbvvUshEF6ZpRAzM7,SBUX,SBUXx,Starbucks xStock,xstocks
 solana,Xstd4ems8vhfGwTngpXCzgnSvJ4oD7E5gExUue2KEZX,COF,COFx,Capital One Financial xStock,xstocks
+solana,Xsg93jDV656ULQ5u9yT2x5DS9b4xGD8aDCtfESSW6Bb,DIS,DISx,The Walt Disney xStock,xstocks
 solana,Xsg3UgvjxpUgV3WZx9Wt9deLx7qvKYp6ZLY6xMY2Dfq,GLW,GLWx,Corning xStock,xstocks
 solana,XsBcnKnZMsPaerLiUQ4eMFy4Fjysot4RugYXYDjiqCP,BA,BAx,Boeing xStock,xstocks
 solana,Xs4VKGG8TTan8UN3mC1ufsDMamBtBLE4Ahfkyv2tfuy,VZ,VZx,Verizon Communications xStock,xstocks
@@ -161,6 +169,7 @@ solana,XsBGEXxbBcuu8Nrokj14G8v4ezT3JYWWLneTzXK8t6Z,CORZ,CORZx,Core Scientific xS
 solana,XsKSh3QDynp6oms9yHjZXbZo3pKzUBoqUFKPHS2g9Bh,RKLB,RKLBx,Rocket Lab xStock,xstocks
 solana,XsMJtFbb8BwzQtck3oRXyAfs7SAPRuTXnSEDNd7BAVz,PL,PLx,Planet Labs xStock,xstocks
 solana,Xsgrm4D6VBTfDx5bs7GNdjtmWDgZ8V79r3YpsYwf5py,SPCE,SPCEx,Virgin Galactic xStock,xstocks
+solana,XstYR6KGqZFchAuhHoEe4mL8W2kL9aqGW1EDBKRrmGB,AXP,AXPx,American Express xStock,xstocks
 solana,XsZUSqxAXKJkEimvD4CoVvEb4WUC92TFgj5zRtBxFeL,WBD,WBDx,Warner Bros. Discovery xStock,xstocks
 solana,XsQLZycSZ7QnBBdBXQaTbQdiUcbRqjNJgyBGAMzhHav,MU,MUx,Micron Technology xStock,xstocks
 solana,Xss5RAku5EH6UViFdvW7ss9xQjwQLsrs2opPMhb3k43,RBLX,RBLXx,Roblox xStock,xstocks
@@ -259,6 +268,7 @@ bsc,0xedb3124e96c64c177eb709cbc64f9977db40ea74,APP,APPon,AppLovin (Ondo Tokenize
 bsc,0x527c6436e1eaa4f2065cde4090f798cb5d031dd6,ARM,ARMon,Arm Holdings plc (Ondo Tokenized),ondo
 bsc,0xb034f6cb52b7f2fd5a7eeeffca6b9adcd6b9a6f6,ASML,ASMLon,ASML Holding NV (Ondo Tokenized),ondo
 bsc,0x0ed2e3180edf393e6bf8db124bd15ddd54de150a,AVGO,AVGOon,Broadcom (Ondo Tokenized),ondo
+bsc,0xd803f8777187d6dee1ea57854aeb957043fb1675,AXP,AXPon,American Express (Ondo Tokenized),ondo
 bsc,0xd5964f3fcee8d649995ab88f04b8982539c282d2,BABA,BABAon,Alibaba (Ondo Tokenized),ondo
 bsc,0xf21132a811ad1a878e21af60f64d4e690c9daa42,BA,BAon,Boeing (Ondo Tokenized),ondo
 bsc,0x467e59ce5d5fe01686d4a80dd1e1dae13549aa6c,BIDU,BIDUon,Baidu (Ondo Tokenized),ondo
@@ -270,6 +280,7 @@ bsc,0xd04a2bb053277721a8321d7441eed5b42fdf7250,CRM,CRMon,Salesforce (Ondo Tokeni
 bsc,0x34304f2f7cc487eb4186e6d69f5905a613474aa2,CSCO,CSCOon,Cisco Systems (Ondo Tokenized),ondo
 bsc,0xd3113a0ad20a46f6a662c63fe8e637f7713e59c7,CVX,CVXon,Chevron (Ondo Tokenized),ondo
 bsc,0x7567c2a46bce46373b454682f3d95e6535bde144,DASH,DASHon,DoorDash (Ondo Tokenized),ondo
+bsc,0xeee9eee593cb8f7946260b4066cba7907f40acfa,DIS,DISon,Disney (Ondo Tokenized),ondo
 bsc,0x00c81d35eddf44c75d4db9e07bdcdc236eb0ebcf,EEM,EEMon,iShares MSCI Emerging Markets ETF (Ondo Tokenized),ondo
 bsc,0x93fac02b22b6743423381d163aec418178019b7a,FIG,FIGon,Figma (Ondo Tokenized),ondo
 bsc,0x5acf40056ed51c8bbcd1b125ef803581ac89a627,FUTU,FUTUon,Futu Holdings (Ondo Tokenized),ondo
@@ -468,6 +479,7 @@ bsc,0x6a4c1b7aa18638fac4c8e0d1961405e27c25baf1,SIL,SILon,Global X Silver Miners 
 bsc,0x732823512ba98d1bcde471ca023ee2a0c9f117b7,SATA,SATAon,Strive Preferred (Ondo Tokenized),ondo
 bsc,0xd0a58bc9d88d3ff48c0294cb7e45937d0e41a928,SPCX,SPCXon,SpaceX (Ondo Tokenized),ondo
 bsc,0x4268f2bfb23a7496504aa5ed1ee325248586299f,SKHY,SKHYon,SK Hynix (Ondo Tokenized),ondo
+bsc,0x817f1f6780f99bcaac394a59cb0261962df5da8b,GOOG,GOOGon,Alphabet Inc. Class C (Ondo Tokenized),ondo
 bsc,0xb18c6a83490dddbc9a83b011173b5b2fb5dc1272,HTZ,HTZon,Hertz Global Holdings (Ondo Tokenized),ondo
 bsc,0x79ed7f4d9668e8e7aaadd12a711d19064840b9a5,WEN,WENon,Wendy's (Ondo Tokenized),ondo
 bsc,0x820f09c2ebe7852e14a1310008bf7af4d29d4f09,TWST,TWSTon,Twist Bioscience (Ondo Tokenized),ondo
@@ -523,6 +535,7 @@ bsc,0x15ec59551096d5ae2df8cde08618035145828548,APP,APPB,Applovin Corp (bStocks),
 bsc,0xee6f4bcc88c2c8583d5a65c7d0c877b464100711,HIMS,HIMSB,Hims & Hers (bStocks),bstocks
 bsc,0xa394dcea3fd3847fd793afbfd163e2e3858b7c65,HOOD,HOODB,Robinhood (bStocks),bstocks
 bsc,0x0393c28065c54e48b45bdb05eff5c401cf891da1,CYPH,CYPHB,Cypherpunk Technologies (bStocks),bstocks
+bsc,0x8a01da0a917d6478fe45779d31f512f304e38129,POPMART,POPMARTB,Pop Mart International Group Ltd (bStocks) - HK 09992,bstocks
 bsc,0xfdc2f2cab77b28f7ef6c819a404706cfa9bca33b,IREN,IRENB,IREN Limited (bStocks),bstocks
 bsc,0x515f386fc664980db2ab30c574ec210983232493,SKDD,SKDDB,GraniteShares 2x Short SK Hynix Daily ETF (bStocks),bstocks
 bsc,0x65c0249d49e3231540fd0db0a1ae9259e6eaaf57,ADBE,ADBEB,Adobe (bStocks),bstocks
@@ -536,6 +549,7 @@ bsc,0x1282493ede6a22753d45cb2c0fdbd8d35e97555a,ALAB,ALABB,Astera Labs (bStocks),
 bsc,0x58b6f5feeb8436489f5bf4a56619092b1fa8e777,ASTS,ASTSB,AST SpaceMobile (bStocks),bstocks
 bsc,0xcdf2f3e0fa43c47a6662a91c9e4a7c5f69762699,MU,MUB,Micron Technology (bStocks),bstocks
 bsc,0xebe29695f8047c13d36e7a790ca8c1b239ffad1c,WDC,WDCB,Western Digital (bStocks),bstocks
+bsc,0xcf79221b50fe0d319811eadb8e4987a3223e5cfe,GIGADEV,GIGADEVB,GigaDevice Semiconductor Inc (bStocks) - HK 03986,bstocks
 bsc,0x0f31e21b7881f5583ea94ddbcb0bcaf22b1abeab,SHAZ,SHAZB,SharonAI (bStocks),bstocks
 bsc,0x1ecfda023c46ca216b5c620ef357a6d0c03951e6,GPRO,GPROB,GoPro (bStocks),bstocks
 bsc,0x205812cdbed920aff76c6580abd681a46d11efc7,QQQ,QQQB,Invesco QQQ Trust (bStocks),bstocks
@@ -579,6 +593,7 @@ bsc,0xfbfb4f79cfb4c34dcd7c82bdee5a0fa199b2e7f9,ASML,ASMLB,ASML (bStocks),bstocks
 bsc,0xe81c6bb0266cd68b4f17278531dd03ea1f12da4e,CBRS,CBRSB,Cerebras (bStocks),bstocks
 bsc,0x41622a9125a22767df8c1dc79fc17299bac4bd0b,RDDT,RDDTB,Reddit (bStocks),bstocks
 bsc,0x7c4d7a180d737dd5a70d8065a90e6746a69c37ea,NOK,NOKB,Nokia (bStocks),bstocks
+bsc,0xed207f059a40c220db06bce64f8a6f2bd288d28f,BYD,BYDB,BYD Company Limited (bStocks) - HK 01211,bstocks
 bsc,0xd6829ea836b6fa224d099d40e54b31262f874631,NFLX,NFLXB,Netflix (bStocks),bstocks
 bsc,0x7f732f9d2f2ea3e7e223c2e737e5257007f90e01,PENG,PENGB,Penguin Solutions (bStocks）,bstocks
 bsc,0xbe82f76637dba2c114c41df856c2c51e522e2cb8,EWY,EWYB,iShares MSCI South Korea ETF (bStocks),bstocks
