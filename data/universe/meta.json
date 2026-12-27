@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T13:31:58+00:00",
+ "fetched_at": "2026-12-27T14:41:56+00:00",
  "categories": [
   "tokenized-stock",
   "xstocks-ecosystem",
@@ -9,7 +9,7 @@
  ],
  "missing_categories": [],
  "tickers_checked": true,
- "tokens": 2003,
- "mapped": 1228,
- "coingecko_vol24": 249340662.91641438
+ "tokens": 2014,
+ "mapped": 1237,
+ "coingecko_vol24": 196457064.08902797
 }
