@@ -1,32 +1,32 @@
 {
-  "checked_at": "2026-12-20T16:02:31+00:00",
+  "checked_at": "2026-12-28T20:38:01+00:00",
   "groups": [
     {
       "network": "bsc",
       "family": "bstocks",
-      "contracts": 128,
-      "reported_pools": 714,
-      "reported_usd": 13536957.42,
+      "contracts": 131,
+      "reported_pools": 954,
+      "reported_usd": 22390017.35,
       "tracked_pools": 50,
-      "tracked_usd": 9516430.12
+      "tracked_usd": 18742025.55
     },
     {
       "network": "bsc",
       "family": "ondo",
       "contracts": 230,
-      "reported_pools": 110,
-      "reported_usd": 3453163.41,
+      "reported_pools": 151,
+      "reported_usd": 14246305.13,
       "tracked_pools": 50,
-      "tracked_usd": 2828918.89
+      "tracked_usd": 14209835.25
     },
     {
       "network": "solana",
       "family": "xstocks",
-      "contracts": 257,
-      "reported_pools": 637,
-      "reported_usd": 8275846.3,
+      "contracts": 258,
+      "reported_pools": 629,
+      "reported_usd": 13213382.49,
       "tracked_pools": 50,
-      "tracked_usd": 5512201.76
+      "tracked_usd": 9377632.95
     }
   ]
 }

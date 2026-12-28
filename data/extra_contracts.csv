@@ -17,6 +17,7 @@ solana,XsSdwPGhuiTBir2bpJTiJkEhfMEn5bG75XevuePua1q,PDD,PDDx,PDD xStock,xstocks
 solana,XsNKpPnrpzt3MRF7dA9EtAxWyrdivwN5xyvHUi2iweV,PENG,PENGx,Penguin Solutions xStock,xstocks
 solana,XsQTDfyyWUBRbLnikwDoSqrcn3YKLG2EDRLHCoQ9e3a,FWDI,FWDIx,Forward Industries xStock,xstocks
 solana,XsSPkcE4GbHiBacr8awTTHpwFBuznazcwEKgdvBCkoz,SQQQ,SQQQx,ProShares UltraPro Short QQQ xStock,xstocks
+solana,XsrH4d2jVBUbZx5YJ3CyPsiN84ugZQGKCbJAoDn9qEd,NVDL,NVDLx,GraniteShares 2x Long NVDA Daily ETF xStock,xstocks
 solana,XsEkwEYVKnvqVF3sxsimXVEEB17jdT9pVA6SP3NBEYe,AMC,AMCx,AMC Entertainment xStock,xstocks
 solana,Xs3N3dcHdWXaJ5dv2ysjMA8DS33vixYYzAgVzkG6L3T,GPRO,GPROx,GoPro xStock,xstocks
 solana,XsPZqWN9qCGwwasxuo3zSEnM6vQbBJ9imktKjUeBMyF,CRDO,CRDOx,Credo Technology xStock,xstocks
@@ -568,8 +569,10 @@ bsc,0x3548da95a9effe481e8604664d75e95821e557f5,BMNR,BMNRB,BitMine Immersion Tech
 bsc,0x26e32dab9f844d7256db4195b3a43750272a51e9,EWJ,EWJB,iShares MSCI Japan ETF (bStocks),bstocks
 bsc,0x95b0409679b55c31772daa2fb4bee7b125b77521,PDD,PDDB,PDD Holdings (bStocks),bstocks
 bsc,0x4af1d41cd9dd950dca43984b43aaa2a8702714ac,FLNC,FLNCB,Fluence Energy (bStocks),bstocks
+bsc,0xe15ceacbd804f2e556761f8da71f7ce082b65bb6,KUAISHOU,KUAISHOUB,Kuaishou Technology (bStocks) - HK 01024,bstocks
 bsc,0x05296f8ede17a56ff900213b5a973f280f94a599,TENCENT,TENCENTB,Tencent (bStocks) - HK 00700,bstocks
 bsc,0xa304bd78e739c0f777202b3eb73ac3736d1df801,AMAT,AMATB,Applied Materials (bStocks),bstocks
+bsc,0x7b0db77de2be91c91c7ee7622ffcd2b6e9bf57b1,NVDL,NVDLB,GraniteShares 2x Long NVDA ETF (bStocks),bstocks
 bsc,0x96e7d606e229448ef817a7f35fd7394c3e15d00c,AMC,AMCB,AMC Entertainment Holdings (bStocks),bstocks
 bsc,0x6e7d451f9d30327d32020f116fa79c23b24e9c8d,CRDO,CRDOB,Credo Technology (bStocks),bstocks
 bsc,0x33e7317e17838fee56b10fe8d0b9ca6ca3090c95,CRWV,CRWVB,CoreWeave (bStocks),bstocks
@@ -589,6 +592,7 @@ bsc,0xe87afb3076aeb0f9b14e368de8145ae6a2826a14,MSTR,MSTRB,Strategy (bStocks),bst
 bsc,0x24824404bb9577697d11a07a5d88341191de6578,EWT,EWTB,iShares MSCI Taiwan ETF (bStocks),bstocks
 bsc,0x7425889fe94f9d693e8daefe88bcced6acfef4c0,META,METAB,Meta (bStocks),bstocks
 bsc,0x0ca5d51d0277bd006fd9607d3e560785ebad8222,PLTR,PLTRB,Palantir (bStocks),bstocks
+bsc,0xd6ffd7a4b38abfbdfbadbdaadd1f8737df65a574,MEITUAN,MEITUANB,Meituan (bStocks) - HK 03690,bstocks
 bsc,0xfbfb4f79cfb4c34dcd7c82bdee5a0fa199b2e7f9,ASML,ASMLB,ASML (bStocks),bstocks
 bsc,0xe81c6bb0266cd68b4f17278531dd03ea1f12da4e,CBRS,CBRSB,Cerebras (bStocks),bstocks
 bsc,0x41622a9125a22767df8c1dc79fc17299bac4bd0b,RDDT,RDDTB,Reddit (bStocks),bstocks
